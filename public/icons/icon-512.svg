@@ -1,0 +1,19 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="512" height="512" rx="128" fill="#05070B"/>
+  <rect x="58" y="58" width="396" height="396" rx="102" fill="url(#bg)" stroke="rgba(255,255,255,0.18)"/>
+  <rect x="108" y="118" width="296" height="276" rx="78" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.22)"/>
+  <circle cx="256" cy="256" r="98" fill="url(#lens)"/>
+  <circle cx="256" cy="256" r="62" fill="#081018" stroke="rgba(255,255,255,0.34)" stroke-width="4"/>
+  <circle cx="290" cy="224" r="22" fill="rgba(154,220,255,0.75)"/>
+  <defs>
+    <linearGradient id="bg" x1="58" y1="58" x2="454" y2="454" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0E1523"/>
+      <stop offset="1" stop-color="#0A0F19"/>
+    </linearGradient>
+    <radialGradient id="lens" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(228 216) rotate(49.54) scale(160)">
+      <stop stop-color="#8EE3FF"/>
+      <stop offset="0.5" stop-color="#23395D"/>
+      <stop offset="1" stop-color="#05070B"/>
+    </radialGradient>
+  </defs>
+</svg>

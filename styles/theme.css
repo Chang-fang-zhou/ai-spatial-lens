@@ -1,0 +1,29 @@
+:root {
+  --font-sans: "SF Pro Display", "Segoe UI Variable", "PingFang SC", "Helvetica Neue",
+    "Noto Sans SC", sans-serif;
+  --page-bg: #05070b;
+  --panel-bg: rgba(10, 16, 24, 0.58);
+  --panel-strong: rgba(13, 19, 31, 0.76);
+  --panel-stroke: rgba(255, 255, 255, 0.14);
+  --panel-highlight: rgba(255, 255, 255, 0.22);
+  --text-primary: #eff6ff;
+  --text-secondary: rgba(225, 235, 255, 0.72);
+  --text-tertiary: rgba(225, 235, 255, 0.52);
+  --accent: #9adcff;
+  --accent-strong: #5f9fff;
+  --success: #a7ffd0;
+  --danger: #ff9eae;
+  --radius-lg: 28px;
+  --radius-md: 20px;
+  --radius-sm: 14px;
+  --shadow-panel: 0 24px 60px rgba(0, 0, 0, 0.36);
+  --shadow-soft: 0 12px 32px rgba(0, 0, 0, 0.28);
+  --safe-top: env(safe-area-inset-top, 0px);
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    scroll-behavior: auto;
+  }
+}
